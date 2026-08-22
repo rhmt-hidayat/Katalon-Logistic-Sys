@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_shipment_type_code</name>
+   <tag></tag>
+   <elementGuidId>1792cd4c-f6ea-4403-a549-d43ff9b1e3d5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'shipment_type_code']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#shipment_type_code</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>4490d02b-aa3a-43a7-b8c5-0b42b8292e06</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>shipment_type_code</value>
+      <webElementGuid>582b40cb-9144-484d-b61b-0a89ef7a601b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>shipment_type_code</value>
+      <webElementGuid>f348f16e-3cd6-4789-ac03-1086ed26347f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control</value>
+      <webElementGuid>287fb236-0870-4fef-9a75-f2d116fef0d1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>04494128-f3f9-4f0c-b2d3-39bd4cab47b0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>required</name>
+      <type>Main</type>
+      <value>required</value>
+      <webElementGuid>fe461e41-42be-4967-a6f8-12c93b939990</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onchange</name>
+      <type>Main</type>
+      <value>ShowShipmentContent()</value>
+      <webElementGuid>456666cb-8b34-4b6e-a1a5-806275c771f1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                        
+                                                  DOKUMEN
+                                                  PAKET
+                                                  KARTU KREDIT
+                                              </value>
+      <webElementGuid>2162105f-e163-47fe-a18e-88c81d9f0ea9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-15c907219b50a77c08c6e637ae703968</value>
+      <webElementGuid>70aa270e-489c-4828-98ad-8a38795770e3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'shipment_type_code']</value>
+      <webElementGuid>ecea166a-07cd-4a0b-ada8-de24ffe6935d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'shipment_type_code']</value>
+      <webElementGuid>978153f9-8d58-42f7-af3f-56b7324c4399</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@name = 'shipment_type_code' and @id = 'shipment_type_code' and (text() = '
+                        
+                                                  DOKUMEN
+                                                  PAKET
+                                                  KARTU KREDIT
+                                              ' or . = '
+                        
+                                                  DOKUMEN
+                                                  PAKET
+                                                  KARTU KREDIT
+                                              ')]</value>
+      <webElementGuid>3228c1e1-29a1-488b-bac6-5170295d3ad0</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

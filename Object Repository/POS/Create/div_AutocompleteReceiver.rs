@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_AutocompleteReceiver</name>
+   <tag></tag>
+   <elementGuidId>1fdb1abd-4492-4b57-a3de-70730b811536</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item ') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item-wrapper ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.ui-autocomplete:nth-child(48) .ui-menu-item:nth-child(5)</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>7f9e3f85-f075-4e50-810f-6cf524e45d34</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ui-menu-item ui-state-focus</value>
+      <webElementGuid>af11fdac-2476-4e5d-9004-aaaf3438a668</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>ui-id-97</value>
+      <webElementGuid>0b7e9c70-cf87-41f6-b035-e2c1ab4e6b94</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>-1</value>
+      <webElementGuid>dca78efd-1634-4230-862b-bb126ade449b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>CGKN01980 - BUSSAN AUTO FINANCE CABANG JAKARTA 1 - SUB CGKN01880</value>
+      <webElementGuid>e47ab048-8627-4dc6-a472-80cf2fecc278</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-57718e84c02ce92284f82f03535c8a23</value>
+      <webElementGuid>5b4cb75e-5f42-4fc3-9f2a-65859fe35e40</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-autocomplete ') and (position() = 48)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item ') and (position() = 5)]</value>
+      <webElementGuid>0585dab7-8198-40d0-9ab5-067cd4be4725</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-autocomplete ') and (position() = 48)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item ') and (position() = 5)]</value>
+      <webElementGuid>7534cce6-96dd-4abd-ad0c-c6a5be085f67</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'ui-id-97' and (text() = 'CGKN01980 - BUSSAN AUTO FINANCE CABANG JAKARTA 1 - SUB CGKN01880' or . = 'CGKN01980 - BUSSAN AUTO FINANCE CABANG JAKARTA 1 - SUB CGKN01880')]</value>
+      <webElementGuid>b9de4994-d781-4e5d-b563-1920693a768c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

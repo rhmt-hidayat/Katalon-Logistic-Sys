@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_Cari Pengirim</name>
+   <tag></tag>
+   <elementGuidId>a6531179-8b23-498b-a3f1-92f3425afb36</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'cari_pengirim']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#cari_pengirim</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>5bf8f304-cd24-4fde-baa5-67e1406c0656</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>55370d21-ade5-4edb-98f4-66093ce17918</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>cari_pengirim</value>
+      <webElementGuid>435343a9-d536-4933-85fd-1047b16315b0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>cari_pengirim</value>
+      <webElementGuid>fd877998-ca9b-4b61-9114-3bdf70e5febb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control ui-autocomplete-input</value>
+      <webElementGuid>8abcc365-cf78-44d3-8813-9fae3874ef7d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Cari Pengirim..</value>
+      <webElementGuid>614395b2-1fe8-4a4c-a0eb-3951fc85c44e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>autocomplete</name>
+      <type>Main</type>
+      <value>off</value>
+      <webElementGuid>fda0e945-38a8-4c79-b91d-14d41a62674c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-a0b516eff0f0e8d6ad705517fec03527</value>
+      <webElementGuid>cd5c745a-b8b9-4add-9449-9d061d5e0d51</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'cari_pengirim']</value>
+      <webElementGuid>9c292177-8aac-4b86-a2ac-0ab6350ed1e1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'cari_pengirim']</value>
+      <webElementGuid>b4d122db-722f-473d-bc7e-9d2a36f180b5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text' and @name = 'cari_pengirim' and @id = 'cari_pengirim' and @placeholder = 'Cari Pengirim..']</value>
+      <webElementGuid>20338803-c110-4703-8775-906a3cefaed1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

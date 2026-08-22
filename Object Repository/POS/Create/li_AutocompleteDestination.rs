@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>li_AutocompleteDestination</name>
+   <tag></tag>
+   <elementGuidId>fa9ef99b-f548-446a-805e-e378726edbb4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item ') and (position() = 2)]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.ui-menu-item:nth-child(2)</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>0f0d9f3f-f55d-4e2c-ae9d-690a0757f199</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ui-menu-item ui-state-focus</value>
+      <webElementGuid>b0e9ee28-b33a-4fca-81ea-c145603f89dc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>ui-id-6</value>
+      <webElementGuid>6c4cce95-42d3-4922-b5a2-810f6c4dd266</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>-1</value>
+      <webElementGuid>a4548fbb-c4dd-469a-acde-67e8acfcb58a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>JAKARTA BARAT, JAKARTA BARAT (JAKARTA BARAT A)</value>
+      <webElementGuid>90905266-f5b9-4c68-93e0-ac068ecc2bb2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-e7e079c0219cf96b65a8c98a9fceacb5</value>
+      <webElementGuid>79d9cdc5-daa9-4756-aa81-3511650a8568</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item ') and (position() = 2)]</value>
+      <webElementGuid>a9cedfdf-70a0-4d34-9e64-a7d6eb7f583b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item ') and (position() = 2)]</value>
+      <webElementGuid>a0594101-d5b7-4623-93d2-3fd2be48d8fd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[@id = 'ui-id-6' and (text() = 'JAKARTA BARAT, JAKARTA BARAT (JAKARTA BARAT A)' or . = 'JAKARTA BARAT, JAKARTA BARAT (JAKARTA BARAT A)')]</value>
+      <webElementGuid>2ab21bf0-3d33-4933-b41a-2855d9fbdecb</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

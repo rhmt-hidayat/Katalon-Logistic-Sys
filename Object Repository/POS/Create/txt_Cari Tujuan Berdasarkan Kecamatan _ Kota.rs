@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_Cari Tujuan Berdasarkan Kecamatan _ Kota</name>
+   <tag></tag>
+   <elementGuidId>e1dda03a-94ef-417e-8ba1-3a94a112e6e2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'destination_district_name']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#destination_district_name</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>a9eb77ae-693f-4fc0-8ade-a4dc29e207e7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>0a89f54f-ef27-4129-9f41-2abd19cc2d36</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>destination_district_name</value>
+      <webElementGuid>dc3e7399-2a1c-4c13-b6ad-cd1e10c22f5e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>destination_district_name</value>
+      <webElementGuid>79563557-d78d-4a49-9958-1a08084c3592</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control ui-autocomplete-input</value>
+      <webElementGuid>0097d762-b47c-4ccd-8e17-47de6f121ace</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Cari Tujuan Berdasarkan Kecamatan / Kota ..</value>
+      <webElementGuid>81a1462f-102e-447c-b102-10536a103f5c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>autocomplete</name>
+      <type>Main</type>
+      <value>off</value>
+      <webElementGuid>b0432f70-4612-49dc-8c0d-377cf6823c65</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-7263aec0f4ee8d90cc798fd6caa753dd</value>
+      <webElementGuid>4eb60a10-b441-402d-b86f-c15cfb028ee7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'destination_district_name']</value>
+      <webElementGuid>04aa537f-e628-4e2f-964c-dbcb8d562af4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'destination_district_name']</value>
+      <webElementGuid>118b1fcb-c7cd-4c0d-a4b5-8d83643a970d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text' and @name = 'destination_district_name' and @id = 'destination_district_name' and @placeholder = 'Cari Tujuan Berdasarkan Kecamatan / Kota ..']</value>
+      <webElementGuid>ffd04183-b5a0-4241-a457-ad6a5fcf16d3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

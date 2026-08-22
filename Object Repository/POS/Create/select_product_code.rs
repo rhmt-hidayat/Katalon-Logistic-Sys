@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_product_code</name>
+   <tag></tag>
+   <elementGuidId>62f5d870-d73e-45c8-b1d9-6b46a4b99778</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'product_code']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#product_code</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>e93068a8-5b42-49ca-ac57-b887caa662a7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>product_code</value>
+      <webElementGuid>db715824-f23a-48f2-8674-fb066782a910</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>product_code</value>
+      <webElementGuid>48a09211-743f-493e-9049-7ce50d0f8bd4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control</value>
+      <webElementGuid>b7fcd0ee-937d-496c-a4c4-9afd8fee04d5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>8a7a93f4-e353-490e-a8f1-744d3fbdd89c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onchange</name>
+      <type>Main</type>
+      <value>ShowServiceType()</value>
+      <webElementGuid>d6037159-346f-41fe-9151-f7aaf1bdb9af</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                        
+                                                  DOMESTIK
+                                                  EKONOMIS
+                                                  TRUCKING
+                                              </value>
+      <webElementGuid>83784e74-948e-4f9c-9819-0902d179c8d2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-2aa0b0b0bcef741c653c9a3cae829737</value>
+      <webElementGuid>dcb7572e-dbc4-415f-8303-b066ff311a64</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'product_code']</value>
+      <webElementGuid>548c09cf-3b77-4b78-ae4e-7b51ef0a3a52</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'product_code']</value>
+      <webElementGuid>2584fee6-ea8e-4a29-98eb-6b9d2cc11246</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@name = 'product_code' and @id = 'product_code' and (text() = '
+                        
+                                                  DOMESTIK
+                                                  EKONOMIS
+                                                  TRUCKING
+                                              ' or . = '
+                        
+                                                  DOMESTIK
+                                                  EKONOMIS
+                                                  TRUCKING
+                                              ')]</value>
+      <webElementGuid>683f1168-ffbf-4272-937f-b1ef1e4594da</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_Cari Asal Berdasarkan Kecamatan _ Kota</name>
+   <tag></tag>
+   <elementGuidId>14c4cc32-fc3e-4a06-b7cf-88c338ebce4f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'origin_district_name']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#origin_district_name</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>e50f7c0f-1eb3-47c6-8de0-7cd5f9043c8b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>b5eae3e3-8b45-4160-b683-52bc4c61066f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>origin_district_name</value>
+      <webElementGuid>035f8494-47a8-4754-898e-70c9fa848d5b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>origin_district_name</value>
+      <webElementGuid>35a3abd3-c870-4ed2-9ab7-cdc514a4226a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control ui-autocomplete-input</value>
+      <webElementGuid>a08d4875-3d83-4e99-b791-9def55954129</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Cari Asal Berdasarkan Kecamatan / Kota ..</value>
+      <webElementGuid>e1611e55-9f41-4fb1-977c-e75199db367d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>autocomplete</name>
+      <type>Main</type>
+      <value>off</value>
+      <webElementGuid>0f4652ab-e598-4013-84f2-e41370eca24b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-77513b637fe5a41f3975399d05fdb198</value>
+      <webElementGuid>3608eea3-15a1-4d82-8ab4-c9ae6b9adb63</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'origin_district_name']</value>
+      <webElementGuid>3afa786b-3aab-40fc-a967-ff0b7581afc9</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'origin_district_name']</value>
+      <webElementGuid>6c7631bd-6d11-441b-a0e0-ea487fc819b7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text' and @name = 'origin_district_name' and @id = 'origin_district_name' and @placeholder = 'Cari Asal Berdasarkan Kecamatan / Kota ..']</value>
+      <webElementGuid>ef287263-d9f1-4955-80a8-1fac48fa9000</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

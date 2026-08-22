@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>td_assert_kilo</name>
+   <tag></tag>
+   <elementGuidId>fbe30286-3906-47f9-99e9-f70824ae2635</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' panel-body ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' table-bordered ') and (position() = 2)]//*[(name() = 'td') and (position() = 4)]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.panel-body .table-bordered:nth-child(2) td:nth-child(4)</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>td</value>
+      <webElementGuid>dfae4c37-4aa7-4882-b86e-b36c3f1f3d3a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>colspan</name>
+      <type>Main</type>
+      <value>2</value>
+      <webElementGuid>b3a4144f-c2b1-4eb3-abd3-ae66ffbeebea</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-9b023d39408ac5797754db180125964f</value>
+      <webElementGuid>ce98f1d8-deef-4965-8b6d-d8f8b5a735ac</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' panel-body ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' table-bordered ') and (position() = 2)]//*[(name() = 'td') and (position() = 4)]</value>
+      <webElementGuid>d0d5fe41-612f-4b82-a3d3-e9142c373b66</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' panel-body ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' table-bordered ') and (position() = 2)]//*[(name() = 'td') and (position() = 4)]</value>
+      <webElementGuid>81107bdc-3981-421f-950f-89da87563f78</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

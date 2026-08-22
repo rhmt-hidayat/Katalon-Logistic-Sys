@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_AutocompleteSender</name>
+   <tag></tag>
+   <elementGuidId>e6fc114d-82b7-49b0-ba2e-43aeb9932382</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item ') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item-wrapper ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.ui-menu-item:nth-child(2) .ui-menu-item-wrapper</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>35c3b0ad-b9f4-408f-8e3b-43c7cf06319c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>ui-id-54</value>
+      <webElementGuid>e1bcbb87-f39a-4521-a666-d1bda08ea878</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>-1</value>
+      <webElementGuid>348156f9-48d9-41da-a4f7-799e6cfbf79e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ui-menu-item-wrapper</value>
+      <webElementGuid>ae3c0857-fe79-42c0-ab41-0271ea0c722c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>CGKN04376 - YUSEN LOGISTICS INDONESIA PT (JAKARTA)</value>
+      <webElementGuid>0402e9cd-d745-4bd3-b6ee-0930c0c0767a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-ec7720a55af6edfc10cb29d670bda862</value>
+      <webElementGuid>76dbb565-7e76-4d4f-ae05-5c29ef1885da</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item ') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item-wrapper ')]</value>
+      <webElementGuid>4b6d30e2-0e89-48c8-925a-a1588b8b7f98</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item ') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item-wrapper ')]</value>
+      <webElementGuid>cf2868c1-5374-42d8-a830-f98306b2469b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'ui-id-54' and (text() = 'CGKN04376 - YUSEN LOGISTICS INDONESIA PT (JAKARTA)' or . = 'CGKN04376 - YUSEN LOGISTICS INDONESIA PT (JAKARTA)')]</value>
+      <webElementGuid>86fafb50-f418-49f2-9340-87bd2aa81c8a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
